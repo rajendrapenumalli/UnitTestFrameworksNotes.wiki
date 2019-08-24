@@ -19,3 +19,4 @@
 ### References:
 * https://medium.com/@nickota/parameterized-tests-junit5-7019bc21b7
 * https://medium.com/@gustavo.ponce.ch/spring-boot-restful-junit-mockito-hamcrest-eclemma-5add7f725d4e
+* https://dzone.com/refcardz/mockito?chapter=1
